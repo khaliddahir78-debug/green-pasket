@@ -186,35 +186,32 @@ function renderApp() {
     <!-- HEADER -->
     <header>
       <div class="container header-container">
-        <button class="logo-link" data-tab="home" aria-label="Go to Home">
-          <svg class="logo-icon" viewBox="0 0 24 24">
-            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
-          </svg>
+        <button class="logo-link" data-tab="home" aria-label="Go to Home" style="font-family: var(--font-headings); font-weight: 800; font-size: 2.2rem; color: var(--color-primary);">
           GreenBasket
         </button>
         
         <nav>
           <ul class="nav-desktop">
-            <li><button class="nav-link ${currentTab === 'home' ? 'active' : ''}" data-tab="home">Home</button></li>
-            <li><button class="nav-link ${currentTab === 'shop' ? 'active' : ''}" data-tab="shop">Shop Products</button></li>
-            <li><button class="nav-link ${currentTab === 'subscriptions' ? 'active' : ''}" data-tab="subscriptions">Subscription Boxes</button></li>
-            <li><button class="nav-link ${currentTab === 'planner' ? 'active' : ''}" data-tab="planner">AI Meal Planner</button></li>
-            <li><button class="nav-link ${currentTab === 'farmers' ? 'active' : ''}" data-tab="farmers">Our Farmers</button></li>
-            <li><button class="nav-link ${currentTab === 'about' ? 'active' : ''}" data-tab="about">About Us</button></li>
+            <li><button class="nav-link ${currentTab === 'shop' ? 'active' : ''}" data-tab="shop">Shop</button></li>
+            <li><button class="nav-link ${currentTab === 'subscriptions' ? 'active' : ''}" data-tab="subscriptions">Subscriptions</button></li>
+            <li><button class="nav-link ${currentTab === 'planner' ? 'active' : ''}" data-tab="planner">AI Planner</button></li>
+            <li><button class="nav-link ${currentTab === 'farmers' ? 'active' : ''}" data-tab="farmers">Farmers</button></li>
+            <li><button class="nav-link ${currentTab === 'about' ? 'active' : ''}" data-tab="about">About</button></li>
             <li><button class="nav-link ${currentTab === 'blog' ? 'active' : ''}" data-tab="blog">Blog</button></li>
-            <li><button class="nav-link ${currentTab === 'contact' ? 'active' : ''}" data-tab="contact">Contact & FAQ</button></li>
           </ul>
         </nav>
         
-        <div class="header-actions">
-          <button class="basket-btn" aria-label="View shopping basket">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <path d="M16 10a4 4 0 0 1-8 0"></path>
+        <div class="header-actions" style="display: flex; align-items: center; gap: 20px;">
+          <button class="basket-btn" aria-label="View shopping basket" style="display: flex; align-items: center; color: var(--color-text-dark); position: relative; border: none; background: transparent; cursor: pointer;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 24px; height: 24px;">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
             </svg>
             <span class="basket-badge">${basket.reduce((total, item) => total + item.quantity, 0)}</span>
           </button>
+          
+          <button class="btn btn-primary" data-tab="subscriptions" style="border-radius: 50px; font-weight: 700; padding: 10px 24px;">Build My Box</button>
           
           <button class="menu-toggle" aria-label="Toggle Navigation Menu">
             <svg viewBox="0 0 24 24">
@@ -226,14 +223,12 @@ function renderApp() {
       
       <!-- MOBILE DRAWER -->
       <ul class="nav-mobile">
-        <li><button class="nav-mobile-link ${currentTab === 'home' ? 'active' : ''}" data-tab="home">Home</button></li>
-        <li><button class="nav-mobile-link ${currentTab === 'shop' ? 'active' : ''}" data-tab="shop">Shop Products</button></li>
-        <li><button class="nav-mobile-link ${currentTab === 'subscriptions' ? 'active' : ''}" data-tab="subscriptions">Subscription Boxes</button></li>
-        <li><button class="nav-mobile-link ${currentTab === 'planner' ? 'active' : ''}" data-tab="planner">AI Meal Planner</button></li>
-        <li><button class="nav-mobile-link ${currentTab === 'farmers' ? 'active' : ''}" data-tab="farmers">Our Farmers</button></li>
-        <li><button class="nav-mobile-link ${currentTab === 'about' ? 'active' : ''}" data-tab="about">About Us</button></li>
+        <li><button class="nav-mobile-link ${currentTab === 'shop' ? 'active' : ''}" data-tab="shop">Shop</button></li>
+        <li><button class="nav-mobile-link ${currentTab === 'subscriptions' ? 'active' : ''}" data-tab="subscriptions">Subscriptions</button></li>
+        <li><button class="nav-mobile-link ${currentTab === 'planner' ? 'active' : ''}" data-tab="planner">AI Planner</button></li>
+        <li><button class="nav-mobile-link ${currentTab === 'farmers' ? 'active' : ''}" data-tab="farmers">Farmers</button></li>
+        <li><button class="nav-mobile-link ${currentTab === 'about' ? 'active' : ''}" data-tab="about">About</button></li>
         <li><button class="nav-mobile-link ${currentTab === 'blog' ? 'active' : ''}" data-tab="blog">Blog</button></li>
-        <li><button class="nav-mobile-link ${currentTab === 'contact' ? 'active' : ''}" data-tab="contact">Contact & FAQ</button></li>
       </ul>
     </header>
 
