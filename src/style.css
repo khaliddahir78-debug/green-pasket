@@ -1,21 +1,22 @@
-/* Design System for GreenBasket Organic */
+/* Design System for GreenBasket Organic - Organic Cinema Palette */
 
 :root {
-  /* Color system - Organic Palette */
-  --color-primary: #1F5132;        /* Deep forest green */
-  --color-secondary: #3F7D4E;      /* Fresh leaf green */
-  --color-sage: #A7C8A0;           /* Soft sage */
-  --color-bg-cream: #FFF8EA;       /* Cream background */
-  --color-bg-white: #FAFAF4;       /* Warm white */
-  --color-accent-brown: #8B5E34;   /* Earth brown accent */
+  /* Color system - Organic Cinema Palette */
+  --color-primary: #012D1A;        /* Primary: Dark Green */
+  --color-secondary: #AACC91;      /* Secondary: Soft Sage Green */
+  --color-sage: #AACC91;           /* Soft sage highlight */
+  --color-bg-cream: #F4F6F1;       /* Neutral light: Page background */
+  --color-bg-white: #FFFFFF;       /* Neutral white: Card background */
+  --color-accent-brown: #54293A;   /* Tertiary: Dark Plum accent */
   --color-accent-honey: #E6A23C;   /* Honey accent */
-  --color-text-dark: #1F2A24;      /* Main text */
-  --color-text-muted: #667267;     /* Muted text */
+  --color-text-dark: #1C2520;      /* Main text */
+  --color-text-muted: #707778;     /* Muted neutral text */
   
   /* Derived colors for interactive elements */
-  --color-primary-light: rgba(31, 81, 50, 0.1);
-  --color-secondary-light: rgba(63, 125, 78, 0.15);
-  --color-border: rgba(31, 42, 36, 0.1);
+  --color-primary-light: #E9F2E3;  /* Light green tint */
+  --color-secondary-light: rgba(170, 204, 145, 0.2);
+  --color-border: #DDE5D8;         /* Soft border */
+  --color-tertiary-light: #F2E8EC; /* Light plum tint */
   
   /* Typography */
   --font-headings: 'Fraunces', Georgia, serif;
@@ -49,8 +50,8 @@
     --color-text-dark: #FAFAF4;
     --color-text-muted: #A3B0A5;
     --color-border: rgba(250, 250, 244, 0.15);
-    --color-primary-light: rgba(167, 200, 160, 0.15);
-    --color-secondary-light: rgba(63, 125, 78, 0.3);
+    --color-primary-light: rgba(170, 204, 145, 0.15);
+    --color-secondary-light: rgba(1, 45, 26, 0.3);
   }
 }
 
@@ -202,7 +203,7 @@ a:hover {
 .btn-remove {
   background: transparent;
   border: none;
-  color: #c0392b;
+  color: var(--color-accent-brown);
   cursor: pointer;
   font-size: 0.85rem;
   text-decoration: underline;
@@ -210,7 +211,7 @@ a:hover {
 }
 
 .btn-remove:hover {
-  color: #e74c3c;
+  color: var(--color-primary);
 }
 
 /* Header & Navigation */
