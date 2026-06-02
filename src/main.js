@@ -237,6 +237,29 @@ function renderApp() {
       
       <!-- 1. HOME PAGE -->
       <section id="home-page" class="page-section ${currentTab === 'home' ? 'active' : ''}">
+        <!-- NEW CINEMATIC INTRO HERO -->
+        <div class="cinematic-intro">
+          <div class="cinematic-spotlight"></div>
+          <div class="cinematic-content">
+            <span class="cinematic-label">GREENBASKET ORGANIC</span>
+            <div class="cinematic-hero-wrapper">
+              <div class="cinematic-image-container">
+                <img src="/hero-basket.png" alt="Fresh organic produce basket — apples, carrots, spinach, tomatoes and more from our farm partners" class="cinematic-image">
+                <div class="cinematic-gradient-overlay"></div>
+              </div>
+              <h1 class="cinematic-title">Crafted for Those<br>Who Choose Fresh</h1>
+            </div>
+            <p class="cinematic-subtitle">Organic food with taste, trust, and smarter daily choices.</p>
+            <div class="cinematic-cta-wrapper">
+              <button class="cinematic-btn" id="cinematic-shop-cta">Explore Organic Collection</button>
+            </div>
+            <button class="cinematic-scroll-indicator" id="cinematic-scroll-btn" aria-label="Scroll down to home section">
+              <span class="cinematic-scroll-text">SCROLL</span>
+              <span class="cinematic-scroll-arrow">↓</span>
+            </button>
+          </div>
+        </div>
+
         <!-- HERO: forced light palette — cream-to-sage gradient, never dark -->
         <div class="hero-section" style="background: linear-gradient(135deg, #E9F2E3 0%, #F7F8F4 55%, #FFFFFF 100%); border-radius: var(--border-radius-lg); padding: var(--spacing-xl); border: 1px solid #DDE5D8; box-shadow: 0 4px 24px rgba(1,45,26,0.07); margin-bottom: var(--spacing-xxl); align-items: center;">
           <div class="hero-content" style="display: flex; flex-direction: column; align-items: flex-start; text-align: left;">
@@ -1387,6 +1410,36 @@ function attachEventListeners() {
       updateBasketCount();
       renderBasketList();
       setTimeout(() => { successArea.innerHTML = ''; }, 6000);
+    });
+  }
+
+  // Cinematic Intro Event Listeners
+  const cinematicShopBtn = document.querySelector('#cinematic-shop-cta');
+  if (cinematicShopBtn) {
+    cinematicShopBtn.addEventListener('click', () => {
+      currentTab = 'shop';
+
+      document.querySelectorAll('[data-tab]').forEach(nav => {
+        if (nav.getAttribute('data-tab') === 'shop') {
+          nav.classList.add('active');
+        } else {
+          nav.classList.remove('active');
+        }
+      });
+
+      renderApp();
+      renderShopProducts();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  const cinematicScrollBtn = document.querySelector('#cinematic-scroll-btn');
+  if (cinematicScrollBtn) {
+    cinematicScrollBtn.addEventListener('click', () => {
+      const targetSec = document.querySelector('.hero-section');
+      if (targetSec) {
+        targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     });
   }
 }
