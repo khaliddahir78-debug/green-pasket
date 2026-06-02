@@ -1,16 +1,15 @@
 /* Design System for GreenBasket Organic - Organic Cinema Palette */
 
 :root {
-  /* Color system - Organic Cinema Palette */
-  --color-primary: #012D1A;        /* Primary: Dark Green */
-  --color-secondary: #AACC91;      /* Secondary: Soft Sage Green */
-  --color-sage: #AACC91;           /* Soft sage highlight */
-  --color-bg-cream: #F4F6F1;       /* Neutral light: Page background */
-  --color-bg-white: #FFFFFF;       /* Neutral white: Card background */
-  --color-accent-brown: #54293A;   /* Tertiary: Dark Plum accent */
-  --color-accent-honey: #E6A23C;   /* Honey accent */
+  /* Color system - Organic Cinema Palette (exact approved hex codes) */
+  --color-primary: #012D1A;        /* Primary: Dark Green — buttons, nav, logo, headings, trust badges */
+  --color-secondary: #AACC91;      /* Secondary: Soft Sage — bg highlights, category cards, organic sections */
+  --color-sage: #AACC91;           /* Alias for secondary */
+  --color-bg-cream: #F4F6F1;       /* Background: Light neutral page bg */
+  --color-bg-white: #FFFFFF;       /* Card background: Pure white */
+  --color-accent-brown: #54293A;   /* Tertiary: Dark Plum — article tags, warning badges, remove buttons */
   --color-text-dark: #1C2520;      /* Main text */
-  --color-text-muted: #707778;     /* Muted neutral text */
+  --color-text-muted: #707778;     /* Neutral: Muted text, borders, helper labels */
   
   /* Derived colors for interactive elements */
   --color-primary-light: #E9F2E3;  /* Light green tint */
@@ -42,18 +41,10 @@
   --shadow-lg: 0 16px 32px rgba(31, 42, 36, 0.12);
 }
 
-/* Dark mode fallback variables */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-bg-cream: #121A15;
-    --color-bg-white: #1A241E;
-    --color-text-dark: #FAFAF4;
-    --color-text-muted: #A3B0A5;
-    --color-border: rgba(250, 250, 244, 0.15);
-    --color-primary-light: rgba(170, 204, 145, 0.15);
-    --color-secondary-light: rgba(1, 45, 26, 0.3);
-  }
-}
+/* Dark mode intentionally disabled — GreenBasket Organic uses a fixed light palette.
+   The Organic Cinema palette is designed for light backgrounds only.
+   Forcing dark mode variables caused the dark-background bug. */
+/* @media (prefers-color-scheme: dark) { ... } — removed */
 
 /* Accessibility: prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
@@ -128,7 +119,7 @@ a:hover {
 
 /* Focus outline for accessibility */
 *:focus-visible {
-  outline: 3px solid var(--color-accent-honey);
+  outline: 3px solid var(--color-secondary);
   outline-offset: 2px;
 }
 
@@ -164,7 +155,8 @@ a:hover {
 }
 
 .btn-primary:hover {
-  background-color: var(--color-secondary);
+  /* Darken slightly — sage green (#AACC91) fails WCAG with white text */
+  background-color: #024d2c;
   color: #ffffff;
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
@@ -191,13 +183,13 @@ a:hover {
 }
 
 .btn-accent {
-  background-color: var(--color-accent-honey);
-  color: var(--color-text-dark);
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
 }
 
 .btn-accent:hover {
-  background-color: #f39c12;
-  color: var(--color-text-dark);
+  background-color: var(--color-primary);
+  color: #FFFFFF;
 }
 
 .btn-remove {
@@ -216,12 +208,12 @@ a:hover {
 
 /* Header & Navigation */
 header {
-  background-color: var(--color-bg-white);
+  background-color: #F7F8F4;   /* Fixed light cream — never dark */
   border-bottom: 1px solid var(--color-border);
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: var(--shadow-sm);
+  box-shadow: 0 1px 3px rgba(1, 45, 26, 0.07);
 }
 
 .header-container {
@@ -363,8 +355,8 @@ header {
   position: absolute;
   top: -2px;
   right: -2px;
-  background-color: var(--color-accent-honey);
-  color: var(--color-text-dark);
+  background-color: var(--color-accent-brown);
+  color: #FFFFFF;
   font-size: 0.75rem;
   font-weight: 700;
   min-width: 18px;
@@ -968,8 +960,8 @@ main {
 }
 
 .planner-disclaimer {
-  background-color: rgba(230, 162, 60, 0.1);
-  border-left: 4px solid var(--color-accent-honey);
+  background-color: var(--color-tertiary-light);
+  border-left: 4px solid var(--color-accent-brown);
   padding: var(--spacing-md);
   border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
   font-size: 0.85rem;
@@ -1158,7 +1150,7 @@ main {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(31, 42, 36, 0.6);
+  background: rgba(1, 45, 26, 0.65);
   backdrop-filter: blur(4px);
   z-index: 300;
   display: none;
@@ -1472,7 +1464,7 @@ main {
 
 /* Success/Status message class */
 .success-msg {
-  background-color: #E8F5E9;
+  background-color: var(--color-primary-light);
   border: 1px solid var(--color-secondary);
   color: var(--color-primary);
   padding: var(--spacing-md);
@@ -1486,13 +1478,13 @@ main {
 /* Footer styling */
 footer {
   background-color: var(--color-primary);
-  color: #FAFAF4;
+  color: var(--color-bg-cream);
   padding: var(--spacing-huge) 0 var(--spacing-xl);
   margin-top: var(--spacing-huge);
 }
 
 footer h3, footer h4 {
-  color: #FFF8EA;
+  color: var(--color-secondary);
 }
 
 .footer-grid {
@@ -1508,7 +1500,7 @@ footer h3, footer h4 {
 }
 
 .footer-about p {
-  color: #A7C8A0;
+  color: var(--color-sage);
 }
 
 .footer-nav {
@@ -1519,7 +1511,7 @@ footer h3, footer h4 {
 }
 
 .footer-nav a, .footer-nav button {
-  color: #A7C8A0;
+  color: var(--color-sage);
   transition: color var(--transition-speed);
   border: none;
   background: transparent;
@@ -1530,7 +1522,7 @@ footer h3, footer h4 {
 }
 
 .footer-nav a:hover, .footer-nav button:hover {
-  color: #FAFAF4;
+  color: var(--color-bg-cream);
 }
 
 .footer-newsletter input {
@@ -1538,14 +1530,14 @@ footer h3, footer h4 {
   padding: 12px;
   border-radius: var(--border-radius-sm);
   border: 1px solid var(--color-sage);
-  background-color: rgba(250, 250, 244, 0.15);
-  color: #fff;
+  background-color: rgba(170, 204, 145, 0.12);
+  color: var(--color-bg-cream);
   font-family: inherit;
   margin-bottom: var(--spacing-sm);
 }
 
 .footer-newsletter input::placeholder {
-  color: #A7C8A0;
+  color: var(--color-sage);
 }
 
 .footer-newsletter button {
@@ -1553,15 +1545,15 @@ footer h3, footer h4 {
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(250, 250, 244, 0.15);
+  border-top: 1px solid rgba(170, 204, 145, 0.2);
   padding-top: var(--spacing-xl);
   text-align: center;
   font-size: 0.85rem;
-  color: #A7C8A0;
+  color: var(--color-sage);
 }
 
 .footer-disclaimer-link {
-  color: #FFF8EA;
+  color: var(--color-secondary);
   text-decoration: underline;
   cursor: pointer;
   margin-left: 5px;

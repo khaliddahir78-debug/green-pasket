@@ -237,37 +237,42 @@ function renderApp() {
       
       <!-- 1. HOME PAGE -->
       <section id="home-page" class="page-section ${currentTab === 'home' ? 'active' : ''}">
-        <div class="hero-section" style="background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-bg-white) 100%); border-radius: var(--border-radius-lg); padding: var(--spacing-xl); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); margin-bottom: var(--spacing-xxl); align-items: center;">
+        <!-- HERO: forced light palette — cream-to-sage gradient, never dark -->
+        <div class="hero-section" style="background: linear-gradient(135deg, #E9F2E3 0%, #F7F8F4 55%, #FFFFFF 100%); border-radius: var(--border-radius-lg); padding: var(--spacing-xl); border: 1px solid #DDE5D8; box-shadow: 0 4px 24px rgba(1,45,26,0.07); margin-bottom: var(--spacing-xxl); align-items: center;">
           <div class="hero-content" style="display: flex; flex-direction: column; align-items: flex-start; text-align: left;">
-            <div class="hero-eyebrow" style="background-color: var(--color-primary); color: #fff; display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: var(--spacing-md); letter-spacing: 0.05em;">
+            <div class="hero-eyebrow" style="background-color: #012D1A; color: #FFFFFF; display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: var(--spacing-md); letter-spacing: 0.05em;">
               Certified Organic &bull; Local Farm Delivery
             </div>
-            <h1 class="hero-title" style="font-size: 3rem; color: var(--color-primary); line-height: 1.15; margin-bottom: var(--spacing-md); font-family: var(--font-headings);">Fresh organic food delivered to your door</h1>
-            <p class="hero-subtitle" style="font-size: 1.1rem; color: var(--color-text-dark); margin-bottom: var(--spacing-xl); line-height: 1.6; font-family: var(--font-body);">Shop certified organic groceries, seasonal farm products, and healthy weekly boxes selected for your lifestyle.</p>
+            <h1 class="hero-title" style="font-size: 3rem; color: #012D1A; line-height: 1.15; margin-bottom: var(--spacing-md); font-family: var(--font-headings);">Fresh organic food delivered to your door</h1>
+            <p class="hero-subtitle" style="font-size: 1.1rem; color: #1C2520; margin-bottom: var(--spacing-xl); line-height: 1.6; font-family: var(--font-body);">Shop certified organic groceries, seasonal farm products, and healthy weekly boxes selected for your lifestyle.</p>
             <div class="hero-ctas" style="display: flex; gap: var(--spacing-md); margin-bottom: var(--spacing-xl); width: 100%; max-width: 480px;">
-              <button class="btn btn-primary" data-tab="shop" style="flex: 1; padding: 14px 24px; font-size: 0.95rem;">Shop Organic Products</button>
-              <button class="btn btn-secondary" data-tab="subscriptions" style="flex: 1; padding: 14px 24px; font-size: 0.95rem;">Build My Weekly Box</button>
+              <button class="btn btn-primary" data-tab="shop" style="flex: 1; padding: 14px 24px; font-size: 0.95rem; background-color: #012D1A; color: #FFFFFF;">Shop Organic Products</button>
+              <button class="btn btn-secondary" data-tab="subscriptions" style="flex: 1; padding: 14px 24px; font-size: 0.95rem; background-color: #FFFFFF; color: #012D1A; border: 2px solid #012D1A;">Build My Weekly Box</button>
             </div>
             
-            <div class="hero-trust-bar" style="display: flex; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--color-border); padding-top: var(--spacing-md); width: 100%; max-width: 480px;">
-              <span style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600;">✓ Certified Organic</span>
-              <span style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600;">✓ Local Farms</span>
-              <span style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600;">✓ Freshness Guarantee</span>
-              <span style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600;">✓ Secure Payment</span>
+            <div class="hero-trust-bar" style="display: flex; flex-wrap: wrap; gap: 12px; border-top: 1px solid #DDE5D8; padding-top: var(--spacing-md); width: 100%; max-width: 480px;">
+              <span style="font-size: 0.8rem; color: #707778; font-weight: 600;">✓ Certified Organic</span>
+              <span style="font-size: 0.8rem; color: #707778; font-weight: 600;">✓ Local Farms</span>
+              <span style="font-size: 0.8rem; color: #707778; font-weight: 600;">✓ Freshness Guarantee</span>
+              <span style="font-size: 0.8rem; color: #707778; font-weight: 600;">✓ Secure Payment</span>
             </div>
           </div>
           
           <div class="hero-image-container" style="display: flex; flex-direction: column; align-items: center; position: relative; width: 100%;">
-            <div class="hero-card-img-wrapper" style="width: 100%; max-width: 460px; height: 320px; border-radius: var(--border-radius-md); overflow: hidden; box-shadow: var(--shadow-lg); border: 4px solid var(--color-bg-white);">
-              <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=800&q=80" alt="Fresh organic vegetables in a basket from our farms" style="width: 100%; height: 100%; object-fit: cover;">
+            <!-- Premium organic basket image — mixed fresh produce, high quality photography -->
+            <div class="hero-card-img-wrapper" style="width: 100%; max-width: 460px; height: 340px; border-radius: var(--border-radius-md); overflow: hidden; box-shadow: 0 12px 40px rgba(1,45,26,0.14); border: 3px solid #FFFFFF; background-color: #F4F6F1;">
+              <img src="/hero-basket.png"
+                   onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80';"
+                   alt="Fresh organic produce basket — apples, carrots, spinach, tomatoes and more from our farm partners"
+                   style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
             </div>
             
-            <!-- Floating cards/badges -->
-            <div class="hero-floating-badges" style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; justify-content: center; width: 100%; max-width: 460px;">
-              <span style="background-color: var(--color-bg-white); border: 1px solid var(--color-border); padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--color-primary); box-shadow: var(--shadow-sm);">✨ 38+ Organic Products</span>
-              <span style="background-color: var(--color-bg-white); border: 1px solid var(--color-border); padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--color-primary); box-shadow: var(--shadow-sm);">📦 Weekly Boxes</span>
-              <span style="background-color: var(--color-bg-white); border: 1px solid var(--color-border); padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--color-primary); box-shadow: var(--shadow-sm);">🤖 AI Meal Planner</span>
-              <span style="background-color: var(--color-bg-white); border: 1px solid var(--color-border); padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: var(--color-primary); box-shadow: var(--shadow-sm);">🥦 Freshness Guarantee</span>
+            <!-- Floating info badges — white bg, dark green text, readable -->
+            <div class="hero-floating-badges" style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; justify-content: center; width: 100%; max-width: 460px;">
+              <span style="background-color: #FFFFFF; border: 1px solid #DDE5D8; padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: #012D1A; box-shadow: 0 2px 8px rgba(1,45,26,0.08);">✨ 38+ Organic Products</span>
+              <span style="background-color: #FFFFFF; border: 1px solid #DDE5D8; padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: #012D1A; box-shadow: 0 2px 8px rgba(1,45,26,0.08);">📦 Weekly Boxes</span>
+              <span style="background-color: #FFFFFF; border: 1px solid #DDE5D8; padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: #012D1A; box-shadow: 0 2px 8px rgba(1,45,26,0.08);">🤖 AI Meal Planner</span>
+              <span style="background-color: #FFFFFF; border: 1px solid #DDE5D8; padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: #012D1A; box-shadow: 0 2px 8px rgba(1,45,26,0.08);">🥦 Freshness Guarantee</span>
             </div>
           </div>
         </div>
