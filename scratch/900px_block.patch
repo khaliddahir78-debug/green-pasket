@@ -1,0 +1,31 @@
+--- a/src/style.css
++++ b/src/style.css
+@@ -3578,6 +3578,28 @@
+ }
+ 
+ 
++@media (max-width: 900px) {
++  .trust-hud-bar {
++    grid-template-columns: 1fr 1fr;
++    border-radius: var(--border-radius-lg);
++  }
++  .box-builder-grid {
++    grid-template-columns: 1fr;
++  }
++  .route-sourcing-flow {
++    display: grid;
++    grid-template-columns: 1fr;
++    gap: var(--spacing-xl);
++  }
++  .route-connector-line {
++    display: none;
++  }
++  .testimonial-deck-grid {
++    grid-template-columns: 1fr;
++    gap: var(--spacing-lg);
++  }
++}
++
+ /* ==========================================================================
+    MOBILE RESPONSIVENESS OVERRIDES & FIXES
+    ========================================================================== */

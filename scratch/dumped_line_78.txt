@@ -1,0 +1,67 @@
+Created At: 2026-06-02T14:51:19Z
+Completed At: 2026-06-02T14:51:22Z
+The following changes were made by the replace_file_content tool to: c:\Users\Tko\Desktop\GreenBasket\src\main.js. If relevant, proactively run terminal commands to execute this code for the USER. Don't ask for permission.
+[diff_block_start]
+@@ -937,140 +937,316 @@
+ 
+       <!-- 3. SUBSCRIPTION BOXES PAGE -->
+       <section id="subscriptions-page" class="page-section ${currentTab === 'subscriptions' ? 'active' : ''}">
+-        <div class="section-header">
+-          <h2>Weekly Organic Subscription Boxes</h2>
+-          <p>Choose a weekly box and let us do the planning. Pick your box size, diet preference, and delivery schedule. We prepare a fresh selection of organic products based on seasonal availability and your selected needs.</p>
+-        </div>
+-
+-        <div class="subscription-grid">
+-          <!-- Student Box -->
+-          <div class="sub-card" data-box="student">
+-            <div class="sub-card-header">
+-              <h3 class="sub-card-title">Student Healthy Box</h3>
+-              <p class="sub-card-price">$19.99 <span>/ week</span></p>
+-              <p style="font-size: 0.85rem; color: var(--color-text-muted);">Affordable clean eating for busy student lives.</p>
+-            </div>
+-            <ul class="sub-card-features">
+-              <li>🥦 Fresh carrots, oats, spinach</li>
+-              <li>🥜 Healthy nuts & pantry basics</li>
+-              <li>🌾 Affordable student quick meals</li>
+-              <li>🚚 Standard delivery inclusion</li>
+-            </ul>
+-            <button class="btn btn-secondary sub-card-cta" data-select-box="student">Select Student Box</button>
+-          </div>
+-
+-          <!-- Single Box -->
+-          <div class="sub-card" data-box="single">
+-            <div class="sub-card-header">
+-              <h3 class="sub-card-title">Single Weekly Box</h3>
+-              <p class="sub-card-price">$29.99 <span>/ week</span></p>
+-              <p style="font-size:
+<truncated 26171 bytes>
+       <button class="btn btn-accent" id="sub-cancel-btn" style="border-radius: 50px; font-weight: 800; text-transform: uppercase; font-size: 0.8rem; padding: 10px; background: var(--color-accent-brown); color: #fff;">Cancel Subscription</button>
++              </div>
++            </div>
++
++            <!-- Right Side Dashboard: Customize upcoming box item selections -->
++            <div class="dashboard-card">
++              <h3 class="upcoming-checklist-title">Tailor Next Delivery Contents</h3>
++              <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-bottom: var(--spacing-md);">
++                Our growers selected these peak-harvest items for your <strong>${activeSubscription.diet}</strong> plan. Exclude products you don't need or prioritize your favorites!
++              </p>
++
++              <div class="upcoming-items-list" id="upcoming-checklist-grid">
++                <!-- Rendered dynamically in renderUpcomingChecklist() -->
++              </div>
++
++              <div style="background-color: var(--color-primary-light); border-radius: var(--border-radius-md); padding: var(--spacing-md); border: 1px solid rgba(170, 204, 145, 0.3); display: flex; align-items: center; gap: var(--spacing-md); margin-top: var(--spacing-lg);">
++                <div style="font-size: 2rem;">🛡️</div>
++                <div style="font-size: 0.78rem; color: var(--color-primary); font-weight: 600; line-height: 1.45;">
++                  <strong>GreenBasket Guarantee:</strong> If an item is excluded, we automatically compensate with extra weights of your prioritized basic products.
++                </div>
++              </div>
++            </div>
++          </div>
++        `}
+       </section>
+ 
+       <!-- 4. AI MEAL PLANNER PAGE -->
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown.

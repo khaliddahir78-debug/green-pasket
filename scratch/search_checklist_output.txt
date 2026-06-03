@@ -1,0 +1,73 @@
+Total occurrences: 4
+Occurrence 0: length of snippet=10000, contains truncated=True
+  First 15 lines:
+    function renderUpcomingChecklist() {
+    
+    const checklistGrid = document.querySelector('#upcoming-checklist-grid');
+    
+    if (!checklistGrid) return;
+    
+    
+    
+    // Items derived from selected active diet
+    
+    const dietItems = {
+    
+    vegan: [
+    
+    { id: 101, name: 'Organic Heirloom Tomatoes', spec: 'Vine-Ripened (500g)', emoji: '🍅' },
+----------------------------------------
+Occurrence 1: length of snippet=10000, contains truncated=True
+  First 15 lines:
+    function renderUpcomingChecklist() {
+    
+    const checklistGrid = document.querySelector('#upcoming-checklist-grid');
+    
+    if (!checklistGrid) return;
+    
+    
+    
+    // Items derived from selected active diet
+    
+    const dietItems = {
+    
+    vegan: [
+    
+    { id: 101, name: 'Organic Heirloom Tomatoes', spec: 'Vine-Ripened (500g)', emoji: '🍅' },
+----------------------------------------
+Occurrence 2: length of snippet=10000, contains truncated=True
+  First 15 lines:
+    function renderUpcomingChecklist() {
+    
+    const checklistGrid = document.querySelector('#upcoming-checklist-grid');
+    
+    if (!checklistGrid) return;
+    
+    
+    
+    // Items derived from selected active diet
+    
+    const dietItems = {
+    
+    vegan: [
+    
+    { id: 101, name: 'Organic Heirloom Tomatoes', spec: 'Vine-Ripened (500g)', emoji: '🍅' },
+----------------------------------------
+Occurrence 3: length of snippet=10000, contains truncated=True
+  First 15 lines:
+    function renderUpcomingChecklist() {
+    
+    const checklistGrid = document.querySelector('#upcoming-checklist-grid');
+    
+    if (!checklistGrid) return;
+    
+    
+    
+    // Items derived from selected active diet
+    
+    const dietItems = {
+    
+    vegan: [
+    
+    { id: 101, name: 'Organic Heirloom Tomatoes', spec: 'Vine-Ripened (500g)', emoji: '🍅' },
+----------------------------------------

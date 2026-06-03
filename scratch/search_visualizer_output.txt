@@ -1,0 +1,166 @@
+Total occurrences of render3DBoxVisualizer: 5
+Occurrence 0 at char 517: contains truncated=True
+  First 30 lines:
+    mersSowingTimeline();
+    
+    }
+    
+    } else if (currentTab === 'subscriptions') {
+    
+    if (!activeSubscription) {
+    
+    render3DBoxVisualizer();
+    
+    } else {
+    
+    renderActiveDashboard();
+    
+    }
+    
+    }
+    
+    initScrollRevealObserver();
+    
+    }
+    
+    
+    
+    function attachEventListeners() {
+    
+    // Navigation tabs switching
+    
+    document.querySelectorAll('[data-tab]').forEach(el => {
+    
+----------------------------------------
+Occurrence 1 at char 1499: contains truncated=False
+  First 30 lines:
+    shop') {
+    
+    renderShopProducts();
+    
+    } else if (tab === 'subscriptions') {
+    
+    if (!activeSubscription) {
+    
+    render3DBoxVisualizer();
+    
+    } else {
+    
+    renderActiveDashboard();
+    
+    }
+    
+    } else if (tab === 'planner') {
+    
+    initPlannerPage();
+    
+    } else if (tab === 'farmers') {
+    
+    initFarmersHub();
+    
+    if (farmersActiveTab === 'growers') {
+    
+    renderFarmersList();
+    
+    } else if (farmersActiveTab === 'map') {
+    
+----------------------------------------
+Occurrence 2 at char 85816: contains truncated=False
+  First 30 lines:
+    ();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2532,"LineContent":"      render3DBoxVisualizer();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2563,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2572,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2576,"LineContent":"    renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2579,"LineContent":"  window.renderPlannerUI = function() {"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2584,"LineContent":"    // --- 1. RENDER LEFT CONFIG SIDEBAR ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2787,"LineContent":"    // --- 2. RENDER RIGHT DISPLAY PANEL ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3059,"LineContent":"    // --- 3. BIND EVENTS TO RENDERED ELEMENTS ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3074,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3085,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3096,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3105,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3118,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3142,"LineContent":"        renderPlannerUI();"}
+    (...118 more results not shown)
+    
+    --- STEP 39 (type=VIEW_FILE) ---
+    Completed At: 2026-06-02T18:12:20Z
+    File Path: `file:///c:/Users/Tko/Desktop/GreenBasket/src/main.js`
+    Total Lines: 8254
+    Total Bytes: 451635
+    Showing lines 4350 to 5149
+    The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+    
+    
+    setTimeout(() => toast.classList.add('show'), 50);
+    
+    
+    
+----------------------------------------
+Occurrence 3 at char 122956: contains truncated=False
+  First 30 lines:
+    ();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2532,"LineContent":"      render3DBoxVisualizer();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2563,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2572,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2576,"LineContent":"    renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2579,"LineContent":"  window.renderPlannerUI = function() {"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2584,"LineContent":"    // --- 1. RENDER LEFT CONFIG SIDEBAR ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2787,"LineContent":"    // --- 2. RENDER RIGHT DISPLAY PANEL ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3059,"LineContent":"    // --- 3. BIND EVENTS TO RENDERED ELEMENTS ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3074,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3085,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3096,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3105,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3118,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3142,"LineContent":"        renderPlannerUI();"}
+    (...118 more results not shown)
+    
+    --- STEP 39 (type=VIEW_FILE) ---
+    Completed At: 2026-06-02T18:12:20Z
+    File Path: `file:///c:/Users/Tko/Desktop/GreenBasket/src/main.js`
+    Total Lines: 8254
+    Total Bytes: 451635
+    Showing lines 4350 to 5149
+    The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+    
+    
+    setTimeout(() => toast.classList.add('show'), 50);
+    
+    
+    
+----------------------------------------
+Occurrence 4 at char 126938: contains truncated=False
+  First 30 lines:
+    ();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2532,"LineContent":"      render3DBoxVisualizer();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2563,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2572,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2576,"LineContent":"    renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2579,"LineContent":"  window.renderPlannerUI = function() {"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2584,"LineContent":"    // --- 1. RENDER LEFT CONFIG SIDEBAR ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":2787,"LineContent":"    // --- 2. RENDER RIGHT DISPLAY PANEL ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3059,"LineContent":"    // --- 3. BIND EVENTS TO RENDERED ELEMENTS ---"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3074,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3085,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3096,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3105,"LineContent":"        renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3118,"LineContent":"          renderPlannerUI();"}
+    {"File":"c:\Users\Tko\Desktop\GreenBasket\src\main.js","LineNumber":3142,"LineContent":"        renderPlannerUI();"}
+    (...118 more results not shown)
+    
+    --- STEP 39 (type=VIEW_FILE) ---
+    Completed At: 2026-06-02T18:12:20Z
+    File Path: `file:///c:/Users/Tko/Desktop/GreenBasket/src/main.js`
+    Total Lines: 8254
+    Total Bytes: 451635
+    Showing lines 4350 to 5149
+    The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+    
+    
+    setTimeout(() => toast.classList.add('show'), 50);
+    
+    
+    
+----------------------------------------

@@ -1,0 +1,403 @@
+omingChecklist();
+
+4016:   startDashboardCountdown();
+
+4017: }
+
+4018: 
+
+4019: function renderUpcomingChecklist() {
+
+4020:   const checklistGrid = document.querySelector('#upcoming-checklist-grid');
+
+4021:   if (!checklistGrid) return;
+
+4022: 
+
+4023:   // Items derived from selected active diet
+
+4024:   const dietItems = {
+
+4025:     vegan: [
+
+4026:       { id: 101, name: 'Organic Heirloom Tomatoes', spec: 'Vine-Ripened (500g)', emoji: '🍅' },
+
+4027:       { id: 102, name: 'Organic Baby Spinach', spec: 'Pre-Washed Crisp (200g)', emoji: '🥬' },
+
+4028:       { id: 103, name: 'Organic Broccoli', spec: 'Fresh Florets (500g)', emoji: '🥦' },
+
+4029:       { id: 104, name: 'Organic Strawberries', spec: 'Pesticide-Free (400g)', emoji: '🍓' },
+
+4030:       { id: 105, name: 'Organic Almond Milk', spec: 'Unsweetened press (1L)', emoji: '🥛' },
+
+4031:       { id: 106, name: 'Dried Mango Slices', spec: 'Solar Dehydrated (150g)', emoji: '🥭' }
+
+4032:     ],
+
+4033:     vegetarian: [
+
+4034:       { id: 201, name: 'Raw Wildflower Honey', spec: 'Unfiltered organ
+<truncated 6688 bytes>
+4157:     const nextDelivery = new Date();
+
+4158:     nextDelivery.setDate(now.getDate() + daysDiff);
+
+4159:     nextDelivery.setHours(9, 0, 0, 0);
+
+4160: 
+
+4161:     const msDiff = nextDelivery.getTime() - now.getTime();
+
+4162:     if (msDiff <= 0) {
+
+4163:       if (daysEl) daysEl.innerText = '00';
+
+4164:       if (hoursEl) hoursEl.innerText = '00';
+
+4165:       if (minsEl) minsEl.innerText = '00';
+
+4166:       if (secsEl) secsEl.innerText = '00';
+
+4167:       return;
+
+4168:     }
+
+4169: 
+
+4170:     const totalSecs = Math.floor(msDiff / 1000);
+
+4171:     const secs = totalSecs % 60;
+
+4172:     const totalMins = Math.floor(totalSecs / 60);
+
+4173:     const mins = totalMins % 60;
+
+4174:     const totalHours = Math.floor(totalMins / 60);
+
+4175:     const hours = totalHours % 24;
+
+4176:     const days = Math.floor(totalHours / 24);
+
+4177: 
+
+4178:     if (daysEl) daysEl.innerText = days.toString().padStart(2, '0');
+
+4179:     if (hoursEl) hoursEl.innerText = hours.toString().padStart(2, '0');
+
+4180:     if (minsEl) minsEl.innerText = mins.toString().padStart(2, '0');
+
+4181:     if (secsEl) secsEl.innerText = secs.toString().padStart(2, '0');
+
+4182:   }
+
+4183: 
+
+4184:   updateClock();
+
+4185:   countdownIntervalId = setInterval(updateClock, 1000);
+
+4186: }
+
+4187: 
+
+4188: // Particle Arc Confetti Explosion to Basket
+
+4189: function triggerBasketConfetti(btn) {
+
+4190:   if (!btn) return;
+
+4191: 
+
+4192:   const rect = btn.getBoundingClientRect();
+
+4193:   const startX = rect.left + rect.width / 2;
+
+4194:   const startY = rect.top + rect.height / 2;
+
+4195: 
+
+4196:   const basketBtn = document.querySelector('.basket-btn');
+
+4197:   if (!basketBtn) return;
+
+4198:   const basketRect = basketBtn.getBoundingClientRect();
+
+4199:   const endX = basketRect.left + basketRect.width / 2;
+
+4200:   const endY = basketRect.top + basketRect.height / 2;
+
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+
+========================================
+
+--- STEP 43 (type=VIEW_FILE) ---
+Created At: 2026-06-02T17:18:22Z
+Completed At: 2026-06-02T17:18:22Z
+File Path: `file:///c:/Users/Tko/Desktop/GreenBasket/src/main.js`
+Total Lines: 8073
+Total Bytes: 447748
+Showing lines 4300 to 4500
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+4300:   const basketDrawer = document.querySelector('#basket-drawer');
+
+4301:   if (basketDrawer && basketDrawer.classList.contains('open')) {
+
+4302:     renderBasketList();
+
+4303:   }
+
+4304: }
+
+4305: 
+
+4306: function removeFromBasket(id) {
+
+4307:   basket = basket.filter(item => item.id != id && item.id !== id);
+
+4308:   updateBasketCount();
+
+4309:   renderBasketList();
+
+4310: }
+
+4311: 
+
+4312: function updateBasketCount() {
+
+4313:   const totalQty = basket.reduce((total, item) => total + item.quantity, 0);
+
+4314:   document.querySelectorAll('.basket-badge').forEach(badge => {
+
+4315:     badge.textContent = totalQty;
+
+4316:   });
+
+4317: }
+
+4318: 
+
+4319: function triggerBadgeBounce() {
+
+4320:   document.querySelectorAll('.basket-btn').forEach(btn => {
+
+4321:     const badge = btn.querySelector('.basket-badge');
+
+4322:     if (badge) {
+
+4323:       badge.classList.remove('bounce');
+
+4324:       void badge.offsetWidth; // Force reflow
+
+4325:       badge.classList.add('bounce');
+
+4326:     }
+
+4327:   });
+
+4328: }
+
+4329: 
+
+4330: function showBasketToast(itemName) {
+
+4331:   let container = document.querySelector('#basket-toast-container');
+
+4332:   if (!container) {
+
+4333:     container = document.createElement('div');
+
+4334:     container.id = 'basket-toast-container';
+
+4335:     document.body.appendChild(container);
+
+4336:   }
+
+4337:   
+
+4338:   const toast = document.createElement('div');
+
+4339:   toast.className = 'basket-toast';
+
+4340:   toast.innerHTML = `
+
+4341:     <span class="basket-toast-icon">🥦</span>
+
+4342:     <div>
+
+4343:       <div style="font-weight: 700; font-size:
+<truncated 6942 bytes>
+
+
+4471:     <div class="step-indicator-bar">
+
+4472:       <div class="step-dot ${checkoutStep >= 1 ? 'active' : ''} ${checkoutStep > 1 ? 'completed' : ''}">1</div>
+
+4473:       <div class="step-dot ${checkoutStep >= 2 ? 'active' : ''} ${checkoutStep > 2 ? 'completed' : ''}">2</div>
+
+4474:       <div class="step-dot ${checkoutStep >= 3 ? 'active' : ''} ${checkoutStep > 3 ? 'completed' : ''}">3</div>
+
+4475:       <div class="step-dot">✔</div>
+
+4476:     </div>
+
+4477:   `;
+
+4478: 
+
+4479:   if (checkoutStep === 1) {
+
+4480:     const progressPercent = Math.min((subtotal / 35) * 100, 100);
+
+4481:     let progressText = '';
+
+4482:     if (subtotal >= 35 || freeShippingPromo) {
+
+4483:       progressText = `<span>🎉 <strong>Free Shipping Unlocked!</strong></span>`;
+
+4484:     } else {
+
+4485:       progressText = `<span>Only <strong>$${(35 - subtotal).toFixed(2)}</strong> away from Free Delivery!</span> <span>$${subtotal.toFixed(2)} / $35</span>`;
+
+4486:     }
+
+4487: 
+
+4488:     innerHTML += `
+
+4489:       <div class="checkout-step-panel active" id="step-panel-1">
+
+4490:         <div class="basket-items-list">
+
+4491:           ${basket.length === 0 ? `
+
+4492:             <div style="text-align: center; color: var(--color-text-muted); margin-top: 50px;">
+
+4493:               <span style="font-size: 2.5rem; display:block; margin-bottom:10px;">🛒</span>
+
+4494:               Your basket is empty.
+
+4495:               <button class="btn btn-secondary" id="close-empty-basket-btn" style="margin-top:15px; font-size:0.8rem; padding: 6px 12px;">Go Shop</button>
+
+4496:             </div>
+
+4497:           ` : basket.map(item => {
+
+4498:             const imgUrl = item.image || 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=600&q=80';
+
+4499:             return `
+
+4500:               <div class="basket-item">
+
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+
+========================================
+
+--- STEP 46 (type=VIEW_FILE) ---
+Created At: 2026-06-02T17:18:27Z
+Completed At: 2026-06-02T17:18:27Z
+File Path: `file:///c:/Users/Tko/Desktop/GreenBasket/src/main.js`
+Total Lines: 8073
+Total Bytes: 447748
+Showing lines 4500 to 5000
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+4500:               <div class="basket-item">
+
+4501:                 <img class="basket-item-img" src="${imgUrl}" alt="${item.name}">
+
+4502:                 <div class="basket-item-details">
+
+4503:                   <div class="basket-item-title">${item.name}</div>
+
+4504:                   <div class="basket-item-subtitle">${item.unit} &times; ${item.quantity}</div>
+
+4505:                   <div class="qty-controls">
+
+4506:                     <button class="qty-btn qty-minus" data-id="${item.id}">-</button>
+
+4507:                     <span class="qty-val">${item.quantity}</span>
+
+4508:                     <button class="qty-btn qty-plus" data-id="${item.id}">+</button>
+
+4509:                   </div>
+
+4510:                 </div>
+
+4511:                 <div style="display:flex; flex-direction:column; align-items:flex-end; gap:6px;">
+
+4512:                   <div class="basket-item-price">$${(item.price * item.quantity).toFixed(2)}</div>
+
+4513:                   <button class="btn-remove" data-remove-id="${item.id}">Remove</button>
+
+4514:                 </div>
+
+4515:               </div>
+
+4516:             `;
+
+4517:           }).join('')}
+
+4518:         </div>
+
+4519: 
+
+4520:         ${basket.length > 0 ? `
+
+4521:           <div class="shipping-progress-container">
+
+4522:             <div class="shipping-progress-text">${progressText}</div>
+
+4523:             <div class="shipping-progress-bar-bg">
+
+4524:               <div class="shipping-progress-bar-fill" style="width: ${freeShippingPromo ? 100 : progressPercent}%">
+
+4525:                 <span class="shipping-truck-icon" style=
+<truncated 21230 bytes>
+ucts-grid');
+
+4973:   if (!grid) return;
+
+4974: 
+
+4975:   const filtered = PRODUCTS.filter(p => {
+
+4976:     if (shopFilters.search && !p.name.toLowerCase().includes(shopFilters.search)) return false;
+
+4977:     if (shopFilters.category !== 'all' && p.category !== shopFilters.category) return false;
+
+4978:     if (shopFilters.diet !== 'all') {
+
+4979:       if (shopFilters.diet === 'vegetarian' && p.diet === 'vegan') {
+
+4980:         // vegan fits vegetarian too
+
+4981:       } else if (p.diet !== shopFilters.diet) {
+
+4982:         return false;
+
+4983:       }
+
+4984:     }
+
+4985:     if (shopFilters.origin !== 'all' && p.origin !== shopFilters.origin) return false;
+
+4986:     if (shopFilters.price !== 'all' && p.grade !== shopFilters.price) return false;
+
+4987:     if (shopFilters.availability !== 'all' && p.availability !== shopFilters.availability) return false;
+
+4988:     return true;
+
+4989:   });
+
+4990: 
+
+4991:   // --- Render Active Filter Pills HUD ---
+
+4992:   const pillsContainer = document.querySelector('#shop-active-filters-pills');
+
+4993:   if (pillsContainer) {
+
+4994:     const activeFilters = [];
+
+4995:     if (shopFilters.search) activeFilters.push({ key: 'search', label: `🔍 "${shopFilters.search}"` });
+
+4996:

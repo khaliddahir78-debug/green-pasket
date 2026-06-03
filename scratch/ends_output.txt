@@ -1,0 +1,60 @@
+
+      <!-- 7. BLOG PAGE -->
+      <section id="blog-page" class="page-section ${currentTab === 'blog' ? 'active' : ''}">
+        <div class="blog-hero-section scroll-reveal">
+          <div class="blog-hero-overlay"></div>
+          <div class="blog-hero-content">
+            <span class="blog-eyebrow">GreenBasket Journal</span>
+            <h2 class="blog-main-title">Healthy Living & Organic Food Blog</h2>
+            <p class="blog-main-subtitle">Deep dive into organic nutrition, sustainable agriculture, and budget-friendly clean eating guides.</p>
+          </div>
+        </div>
+
+        <div class="blog-controls-container">
+          <div class="blog-search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="blog-search" placeholder="Search the journal..." value="${blogFilters.search || ''}">
+            ${blogFilters.search ? `<button id="clear-blog-search-btn" class="clear-search-btn">&times;</button>` : ''}
+          </div>
+
+          <div class="blog-tags-scroll">
+            <div class="blog-tags-container">
+              ${['all', 'Budget Tips', 'Subscription Guides', 'Seasonal Eating', 'Organic Science', 'Student Healthy Foods', 'Sourcing Standards'].map(tag => `
+                <button class="blog-tag-pill ${blogFilters.tag === tag ? 'active' : ''}" data-blog-tag="${tag}">
+                  ${tag === 'all' ? 'All Guides' : tag}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-grid-3d" id="blog-grid-area">
+          <!-- Rendered via JS -->
+        </div>
+      </section>
+
+      <!-- 8. CONTACT & FAQ PAGE -->
+      <section id="contact-page" class="page-section ${currentTab === 'contact' ? 'active' : ''}">
+        <div class="section-header">
+          <h2>Contact Us & FAQ</h2>
+          <p>Get fast customer assistance or search answers regarding delivery zones, weekly subscriptions, and our smart meal assistant.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-card">
+            <h3>Get In Touch</h3>
+            <p style="margin-bottom: var(--spacing-lg);">Have questions about organic groceries or healthy food delivery? Let us help.</p>
+            
+            <div class="contact-method">
+              <div class="contact-method-icon">💬</div>
+              <div>
+                <strong>WhatsApp Support</strong>
+                <p style="margin-bottom: 0;">+1 (555) 321-4321 (Mock Support)</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-method-icon">✉️</div>

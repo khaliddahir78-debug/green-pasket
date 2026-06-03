@@ -1,0 +1,42 @@
+function initFarmBookingForm() {\r
+-  const form = document.querySelector('#farm-booking-form');\r
+-  const ticketOutput = document.querySelector('#booking-ticket-output');\r
+-  if (!form || !ticketOutput) return;\r
+-\r
+-  // Render initial empty state or current ticket\r
+-  if (farmersBookingPass) {\r
+-    renderAccessTicket();\r
+-  } else {\r
+-    ticketOutput.innerHTML = `\r
+-      <div class="planner-output-empty" style="animation: fadeIn 0.4s ease-out;">\r
+-        <span style="font-size: 48px;">\ud83c\udfab</span>\r
+-        <p style="margin-top: 10px; color: var(--color-text-muted);">Configure booking preferences and submit details to generate a printable tour access ticket pass.</p>\r
+-      </div>\r
+-    `;\r
+-  }\r
+-\r
+-  form.addEventListener('submit', (e) => {\r
+-    e.preventDefault();\r
+-\r
+-    const farmId = parseInt(document.querySelector('#booking-farm').value);\r
+-    const date = document.querySelector('#booking-date').value;\r
+-    const slot = document.querySelector('#booking-slot').value;\r
+-    const guests = parseInt(document.querySelector('#booking-guests').value);\r
+-    const email = document.querySelector('#booking-email').value;\r
+-\r
+-    const f = FARMERS.find(farmer => farmer.id === farmId);\r
+-\r
+-    // Set global ticket state\r
+-    farmersBookingPass = {\r
+-      farmName: f.name,\r
+-      location: f.location,\r
+-      date: date,\r
+-      timeSlot: slot,\r
+-      guestsCount: guests,\r
+-      email: email,\r
+-      ticketCode: 'GBF-' + Math.floor(100000 + Math.random() * 900000)\r
+-    };\r
+-\r
+-    renderAccessTicket();\r
+-  });\r
+-}

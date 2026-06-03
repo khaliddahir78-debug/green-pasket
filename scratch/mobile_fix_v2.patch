@@ -1,0 +1,56 @@
+--- a/src/style.css
++++ b/src/style.css
+@@ -3579,3 +3579,53 @@
+ 
+ 
+ 
++/* ========================================================================== */
++   MOBILE RESPONSIVENESS OVERRIDES & FIXES
++   ========================================================================== */
++
++@media (max-width: 768px) {
++  /* Header Redundancy Cleanup */
++  .header-actions .btn-primary,
++  .header-actions #header-login-btn,
++  .header-actions .user-profile-menu-container {
++    display: none !important;
++  }
++
++  /* Crate Builder Layout Padding & Sizing Overrides */
++  .box-builder-section {
++    padding: var(--spacing-md) !important;
++  }
++  .box-builder-selectors {
++    padding: var(--spacing-md) var(--spacing-sm) !important;
++  }
++  .crate-perspective {
++    height: 280px !important;
++  }
++  .crate-3d {
++    transform: rotateX(55deg) rotateZ(-35deg) scale(0.75) !important;
++  }
++  .crate-3d:hover {
++    transform: rotateX(50deg) rotateZ(-25deg) scale(0.75) !important;
++  }
++}
++
++@media (max-width: 480px) {
++  /* Produce Selector buttons wrap to 2 columns */
++  .produce-selection-grid {
++    grid-template-columns: repeat(2, 1fr) !important;
++    gap: 8px !important;
++  }
++
++  .produce-selection-btn {
++    padding: 8px 4px !important;
++  }
++
++  .produce-btn-name {
++    font-size: 0.75rem !important;
++  }
++
++  /* Box Builder Base Tier Buttons Stacking */
++  .box-builder-selectors .config-options {
++    grid-template-columns: 1fr !important;
++  }
++}
