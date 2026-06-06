@@ -6471,6 +6471,76 @@ footer h3, footer h4 {
 }
 
 /* ==========================================================================
+   MOBILE HERO — disable all scroll-driven & particle animations (≤ 768px)
+   Only the .scroll-expand-container and its children are affected here.
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* Collapse the tall scroll-travel space to a single viewport height */
+  .scroll-expand-container {
+    height: 100vh;
+  }
+
+  /* Keep sticky as relative — no extra scroll space */
+  .scroll-expand-sticky {
+    position: relative;
+    height: 100vh;
+  }
+
+  /* Show the background image (no JS-driven opacity changes) */
+  .scroll-expand-bg {
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  /* Keep the dark overlay visible for contrast */
+  .scroll-expand-bg-overlay {
+    opacity: 1 !important;
+  }
+
+  /* Show the GREEN / BASKET split titles — static, no scroll-driven movement */
+  .scroll-expand-title-container {
+    display: flex !important;
+    gap: 8vw;
+    pointer-events: none;
+    z-index: 3;
+  }
+
+  .scroll-expand-title {
+    transform: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+    font-size: 3rem;
+  }
+
+  /* Hide the scroll-driven media overlay so card image shows */
+  .scroll-expand-media-overlay {
+    opacity: 0 !important;
+    transition: none !important;
+  }
+
+  /* Card: static, centered, fixed size — no scroll-driven expansion */
+  .scroll-expand-card {
+    display: none !important;
+  }
+
+  /* Kill ALL floating-particle animations — hide them entirely */
+  .floating-particle,
+  .fp-1,
+  .fp-2,
+  .fp-3,
+  .fp-4 {
+    animation: none !important;
+    opacity: 0 !important;
+    pointer-events: none;
+  }
+
+  /* Hide the text content overlay (subtitle + CTA buttons) on mobile hero */
+  .scroll-expand-content {
+    opacity: 0 !important;
+  }
+}
+
+/* ==========================================================================
    PREMIUM SCROLL-REVEAL SYSTEM (INTERSECTION OBSERVER)
    ========================================================================== */
 
@@ -7529,15 +7599,17 @@ footer h3, footer h4 {
 
 .box-builder-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
+  max-width: 650px;
+  margin: 0 auto;
   gap: var(--spacing-xxl);
   align-items: center;
 }
 
 .crate-perspective {
+  display: none !important; /* Hidden/removed per user request */
   perspective: 1000px;
   height: 380px;
-  display: flex;
   align-items: center;
   justify-content: center;
   position: relative;

@@ -8748,6 +8748,30 @@ function initHeroAnimation() {
   const container = document.querySelector('.scroll-expand-container');
   if (!container) return;
 
+  // --- MOBILE: skip all scroll/canvas animation ---
+  if (window.innerWidth <= 768) {
+    // Show the content overlay statically so the hero is readable
+    const content = container.querySelector('.scroll-expand-content');
+    const card = container.querySelector('.scroll-expand-card');
+    const mediaOverlay = container.querySelector('.scroll-expand-media-overlay');
+    const bg = container.querySelector('.scroll-expand-bg');
+    if (content) {
+      content.style.opacity = '1';
+      content.style.pointerEvents = 'auto';
+      content.style.transform = 'translateY(0)';
+    }
+    if (card) {
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      card.style.width = `${vw}px`;
+      card.style.height = `${vh}px`;
+      card.style.borderRadius = '0';
+    }
+    if (mediaOverlay) mediaOverlay.style.opacity = '0';
+    if (bg) bg.style.opacity = '0';
+    return; // no scroll listeners, no rAF
+  }
+
   const sticky = container.querySelector('.scroll-expand-sticky');
   const bg = container.querySelector('.scroll-expand-bg');
   const titleLeft = container.querySelector('.scroll-expand-title-left');
