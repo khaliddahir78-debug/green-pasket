@@ -1158,9 +1158,9 @@ function renderApp() {
             <!-- Review 1 -->
             <div class="testimonial-card-3d tilt-3d">
               <div class="testimonial-user-badge">
-                <img class="testimonial-avatar" src="${getProxyImageUrl('/hamzah_bashar.jpg')}" alt="Sarah M.">
+                <img class="testimonial-avatar" src="${getProxyImageUrl('/hamzah_bashar.jpg')}" alt="Hamzah BASHAR">
                 <div class="testimonial-name-role">
-                  <span class="testimonial-name">Sarah M.</span>
+                  <span class="testimonial-name">Hamzah BASHAR</span>
                   <span class="testimonial-role">Mother of 2, Organic Consumer</span>
                 </div>
               </div>
@@ -1173,9 +1173,9 @@ function renderApp() {
             <!-- Review 2 -->
             <div class="testimonial-card-3d tilt-3d">
               <div class="testimonial-user-badge">
-                <img class="testimonial-avatar" src="${getProxyImageUrl('/khalid_khayr.jpg')}" alt="David K.">
+                <img class="testimonial-avatar" src="${getProxyImageUrl('/khalid_khayr.jpg')}" alt="khalid khayr">
                 <div class="testimonial-name-role">
-                  <span class="testimonial-name">David K.</span>
+                  <span class="testimonial-name">khalid khayr</span>
                   <span class="testimonial-role">Fitness Enthusiast</span>
                 </div>
               </div>
@@ -1188,9 +1188,9 @@ function renderApp() {
             <!-- Review 3 -->
             <div class="testimonial-card-3d tilt-3d">
               <div class="testimonial-user-badge">
-                <img class="testimonial-avatar" src="${getProxyImageUrl('/hamzah_bashar.jpg')}" alt="Elena R.">
+                <img class="testimonial-avatar" src="${getProxyImageUrl('/hamzah_bashar.jpg')}" alt="Hamzah BASHAR">
                 <div class="testimonial-name-role">
-                  <span class="testimonial-name">Elena R.</span>
+                  <span class="testimonial-name">Hamzah BASHAR</span>
                   <span class="testimonial-role">Nutritionist</span>
                 </div>
               </div>
@@ -2269,7 +2269,7 @@ function renderApp() {
               <!-- Staff 1 -->
               <div class="staff-card-ops">
                 <div class="staff-avatar-wrapper">
-                  <img src="/hamzah_bashar.jpg" alt="Elena Avatar" class="staff-avatar-ops">
+                  <img src="/hamzah_bashar.jpg" alt="Hamzah BASHAR" class="staff-avatar-ops">
                   <span class="staff-status-dot"></span>
                 </div>
                 <div class="staff-details-ops">
@@ -2281,7 +2281,7 @@ function renderApp() {
               <!-- Staff 2 -->
               <div class="staff-card-ops">
                 <div class="staff-avatar-wrapper">
-                  <img src="/khalid_khayr.jpg" alt="Marcus Avatar" class="staff-avatar-ops">
+                  <img src="/khalid_khayr.jpg" alt="khalid khayr" class="staff-avatar-ops">
                   <span class="staff-status-dot"></span>
                 </div>
                 <div class="staff-details-ops">
@@ -2293,7 +2293,7 @@ function renderApp() {
               <!-- Staff 3 -->
               <div class="staff-card-ops">
                 <div class="staff-avatar-wrapper">
-                  <img src="/hamzah_bashar.jpg" alt="Clara Avatar" class="staff-avatar-ops">
+                  <img src="/hamzah_bashar.jpg" alt="Hamzah BASHAR" class="staff-avatar-ops">
                   <span class="staff-status-dot"></span>
                 </div>
                 <div class="staff-details-ops">
