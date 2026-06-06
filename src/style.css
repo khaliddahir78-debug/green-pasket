@@ -7248,9 +7248,13 @@ footer h3, footer h4 {
 
 @media (max-width: 768px) {
   .about-subnav {
+    position: static !important;
+    transform: none !important;
     flex-wrap: wrap;
     border-radius: var(--border-radius-md);
+    margin-bottom: var(--spacing-xl) !important;
   }
+
   .about-nav-btn {
     width: 100%;
     justify-content: center;
@@ -9666,6 +9670,7 @@ footer h3, footer h4 {
    ========================================================================== */
 
 @media (max-width: 768px) {
+
   /* Header Redundancy Cleanup */
   .header-actions .btn-primary,
   .header-actions #header-login-btn,
@@ -9677,17 +9682,118 @@ footer h3, footer h4 {
   .box-builder-section {
     padding: var(--spacing-md) !important;
   }
+
   .box-builder-selectors {
     padding: var(--spacing-md) var(--spacing-sm) !important;
   }
+
+  /* Hide the 3D crate/box section entirely on mobile */
   .crate-perspective {
-    height: 280px !important;
+    display: none !important;
   }
-  .crate-3d {
-    transform: rotateX(55deg) rotateZ(-35deg) scale(0.75) !important;
+
+  /* Make the search/filter area on the Shop page flow normally above cards */
+  .shop-filters-sidebar {
+    position: static !important;
+    transform: none !important;
+    margin-bottom: var(--spacing-xl) !important;
+    width: 100% !important;
   }
-  .crate-3d:hover {
-    transform: rotateX(50deg) rotateZ(-25deg) scale(0.75) !important;
+
+  /* --- Mobile Login Modal Fixes --- */
+  .login-3d-scene {
+    perspective: none !important;
+  }
+
+  .login-card-3d {
+    width: 100% !important;
+    max-width: 380px !important;
+    height: auto !important;
+    transform: none !important;
+    transform-style: flat !important;
+  }
+
+  .login-card-face {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    inset: auto !important;
+    transform: none !important;
+    backface-visibility: visible !important;
+    transform-style: flat !important;
+    display: none !important;
+    height: auto !important;
+    padding: 24px 20px !important;
+    border-radius: var(--border-radius-lg) !important;
+    box-shadow: var(--shadow-lg) !important;
+    justify-content: flex-start !important;
+    gap: var(--spacing-md) !important;
+  }
+
+  /* Show only active face based on state classes */
+  .login-card-3d:not(.flipped-signup):not(.flipped-forgot) .face-front {
+    display: flex !important;
+    pointer-events: auto !important;
+  }
+
+  .login-card-3d.flipped-signup .face-back {
+    display: flex !important;
+    pointer-events: auto !important;
+  }
+
+  .login-card-3d.flipped-forgot .face-forgot {
+    display: flex !important;
+    pointer-events: auto !important;
+  }
+
+  /* Spacing and layout corrections for form inputs and buttons */
+  .cinematic-form {
+    transform: none !important;
+    gap: var(--spacing-md) !important;
+  }
+
+  .input-group-3d {
+    transform: none !important;
+  }
+
+  .rotating-seal-container,
+  .cinematic-title,
+  .cinematic-subtitle {
+    transform: none !important;
+  }
+
+  .cinematic-title {
+    font-size: 1.4rem !important;
+  }
+
+  .cinematic-subtitle {
+    margin-bottom: 12px !important;
+  }
+
+  .form-actions-3d {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
+    gap: var(--spacing-sm) !important;
+    flex-wrap: wrap !important;
+  }
+
+  .btn-cinematic-3d {
+    transform: none !important;
+  }
+
+  .social-grid-3d {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: var(--spacing-md) !important;
+  }
+
+  .social-btn-3d {
+    transform: none !important;
   }
 }
 
